@@ -15,3 +15,4 @@ class miClase
 $miObjeto = new miClase();
 ?>
 ```
+  - *__construct* se ejecuta automáticamente
