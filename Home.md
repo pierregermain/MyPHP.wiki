@@ -1,7 +1,7 @@
 Welcome to the MyPHP wiki!
 
 
-index.php
+# Creación de Clases y Objetos
 
 ```
 <?php
