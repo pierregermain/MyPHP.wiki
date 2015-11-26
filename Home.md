@@ -1,7 +1,7 @@
 Welcome to the MyPHP wiki!
 
 
-# Creación de Clases y Objetos
+# Creación de Clases e instanciar Objetos
 
 ```
 <?php
