@@ -17,7 +17,7 @@ $miObjeto = new miClase();
 ```
   - *__construct* se ejecuta automáticamente
 
-# Operadores
+# Variables
 
 ```
 <?php
@@ -26,10 +26,6 @@ class miClase
   //  Constructor
   public function __construct()
   {
-
-    //  SECCION 1: HOLA MUNDO
-
-    echo "Hola Mundo<br>";
 
     //  SECCION 2: VARIABLES
     echo "<hr>";
@@ -55,8 +51,20 @@ class miClase
        1=> 'dolar', 
        2=> 'euro'); 
     echo "peso:".$monedas[0]."<br>";
+     
+   }
+}
 
-    //  SECCION 3:  OPERADORES
+// Objeto que llama a nuestra clase
+$miObjeto = new miClase();
+
+?>
+
+```
+
+# SECCION 3:  OPERADORES
+
+```
     echo "<hr>";
 
     // Operadores
@@ -118,7 +126,11 @@ class miClase
     $a++;
     $a--;
 
-    // SECCION 4: ESTRUCTURAS IF - ELSE
+```
+
+# SECCION 4: ESTRUCTURAS IF - ELSE
+
+```
     echo "<hr>";
 
     $a = 10;
@@ -140,16 +152,5 @@ class miClase
     	echo "alum [" .$key . "] =". $val . "<br>"; 
     }
      
-
-
-
-     
-   }
-}
-
-// Objeto que llama a nuestra clase
-$miObjeto = new miClase();
-
-?>
-
 ```
+
