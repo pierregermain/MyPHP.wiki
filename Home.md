@@ -141,8 +141,10 @@ $miObjeto = new miClase();
     else {
     	echo $a." no es mayor que ".$b;
     }
+```
+# SECCION 5: TRABAJAR CON ARRAYS
 
-    // SECCION 5: TRABAJAR CON ARRAYS
+```
     echo "<hr>";
 
     // Ordenar un Array e imprimirlo
