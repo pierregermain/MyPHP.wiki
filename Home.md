@@ -47,7 +47,7 @@ $miObjeto = new miClase();
 
 ```
 
-# OPERADORES
+# Operadores
 
 ```
 
@@ -113,7 +113,7 @@ $miObjeto = new miClase();
 
 ```
 
-# ESTRUCTURAS IF - ELSE
+# Estructuras IF - ELSE
 
 ```
 
@@ -127,7 +127,7 @@ $miObjeto = new miClase();
     }
 ```
 
-# TRABAJAR CON ARRAYS
+# Trabajar con Arrays
 
 ```
     // Ordenar un Array e imprimirlo
