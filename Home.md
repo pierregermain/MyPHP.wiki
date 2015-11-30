@@ -19,6 +19,7 @@ $miObjeto = new miClase();
 
 # Operadores
 
+```
 <?php
 class miClase
 {
