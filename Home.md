@@ -20,16 +20,6 @@ $miObjeto = new miClase();
 # Variables
 
 ```
-<?php
-class miClase
-{
-  //  Constructor
-  public function __construct()
-  {
-
-    //  SECCION 2: VARIABLES
-    echo "<hr>";
-
 
     // Variables
     $nombre = "juan";// String
@@ -55,17 +45,12 @@ class miClase
    }
 }
 
-// Objeto que llama a nuestra clase
-$miObjeto = new miClase();
+```
 
-?>
+# OPERADORES
 
 ```
 
-# SECCION 3:  OPERADORES
-
-```
-    echo "<hr>";
 
     // Operadores
     $a = 6;
@@ -128,10 +113,9 @@ $miObjeto = new miClase();
 
 ```
 
-# SECCION 4: ESTRUCTURAS IF - ELSE
+# ESTRUCTURAS IF - ELSE
 
 ```
-    echo "<hr>";
 
     $a = 10;
     $b = 5;
@@ -142,7 +126,8 @@ $miObjeto = new miClase();
     	echo $a." no es mayor que ".$b;
     }
 ```
-# SECCION 5: TRABAJAR CON ARRAYS
+
+# TRABAJAR CON ARRAYS
 
 ```
     echo "<hr>";
