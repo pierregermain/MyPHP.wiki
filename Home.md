@@ -130,13 +130,32 @@ $miObjeto = new miClase();
 # TRABAJAR CON ARRAYS
 
 ```
-    echo "<hr>";
-
     // Ordenar un Array e imprimirlo
     $alum = array ("Gerard","Juan","Fran","Alba","Ana");
     sort ($alum);
     foreach ($alum as $key => $val){
     	echo "alum [" .$key . "] =". $val . "<br>"; 
+    }
+     
+    // Ordenar Array inversamente
+    echo "<hr>";
+    rsort ($alum);
+    foreach ($alum as $key => $val){
+    	echo "alum [" .$key . "] =". $val . "<br>"; 
+    }
+
+    // Ordenar Array por índice
+    // Uso de Array asociativos
+    echo "<hr>";
+    $nombres = array(
+    	"h" => "Ale",
+    	"e" => "Marco",
+    	"z" => "Bryan",
+    	"a" => "America");
+
+    ksort ($nombres);
+    foreach ($nombres as $key => $val){
+    	echo "nombres [" .$key . "] =". $val . "<br>"; 
     }
      
 ```
