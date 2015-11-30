@@ -19,35 +19,44 @@ $miObjeto = new miClase();
 
 # Operadores
 
-```
-
 <?php
 class miClase
 {
+  //  Constructor
   public function __construct()
   {
-    echo "Hola Mundo\n";
+
+    //  SECCION 1: HOLA MUNDO
+
+    echo "Hola Mundo<br>";
+
+    //  SECCION 2: VARIABLES
+    echo "<hr>";
+
 
     // Variables
     $nombre = "juan";// String
     $edad = "13"; // Entero
     $meses = "15.5"; // Decimales
     
-    echo "nombre:".$nombre."\n";
+    echo "nombre:".$nombre."<br>";
     
     // Array v1
     $arreglo[0] = $nombre;
     $arreglo[1] = $edad;
     $arreglo[2] = $meses;
     
-    echo "edad:".$arreglo[1]."\n";
+    echo "edad:".$arreglo[1]."<br>";
     
     // Array v2
     $monedas = array
       (0=> 'peso', 
        1=> 'dolar', 
        2=> 'euro'); 
-    echo "peso:".$monedas[0]."\n";
+    echo "peso:".$monedas[0]."<br>";
+
+    //  SECCION 3:  OPERADORES
+    echo "<hr>";
 
     // Operadores
     $a = 6;
@@ -56,23 +65,23 @@ class miClase
     $d = $a - $b; // resta
     $e = $a * $b; // multiplicacion
     $f = $a % $b; // resto
-    echo "f:".$f."\n";
+    echo "f:".$f."<br>";
 
     // Comparación de valores
-    if ($a >  $b) {echo "mayor\n";}
-    if ($a >= $b) {echo "mayor o igual\n";}
-    if ($b <  $a) {echo "menor\n";}
-    if ($a <= $a) {echo "menor o igual\n";}
-    if ($a == $a) {echo "igual\n";}
+    if ($a >  $b) {echo "mayor<br>";}
+    if ($a >= $b) {echo "mayor o igual<br>";}
+    if ($b <  $a) {echo "menor<br>";}
+    if ($a <= $a) {echo "menor o igual<br>";}
+    if ($a == $a) {echo "igual<br>";}
 
     // Comparación de tipo de dato
     $aa = 3;
     $bb = '3';
     if ($aa === $bb) {
-      echo "si es el mismo tipo de dato"."\n";
+      echo "si es el mismo tipo de dato"."<br>";
     }
     else {
-      echo "no es el mismo tipo de dato"."\n";
+      echo "no es el mismo tipo de dato"."<br>";
     }
 
     // OPERADORES LÓGICOS
@@ -86,30 +95,60 @@ class miClase
     $cc = ($a and $b);
     $cc = ($a & $b);
     if ($cc == true){
-      echo "cc: true\n";
+      echo "cc: true<br>";
     }
     else {
-      echo "cc: false\n";
+      echo "cc: false<br>";
    }
 
     // Or 
     $dd = ($a or $b);
     $dd = ($a || $b);
     if ($dd == true){
-      echo "dd: true\n";
+      echo "dd: true<br>";
     }
     else {
-      echo "dd: false\n";
+      echo "dd: false<br>";
    }
-    echo "dd:".$c."\n";
+    echo "dd:".$c."<br>";
 
 
     // Incremento y decremento
     $a++;
     $a--;
+
+    // SECCION 4: ESTRUCTURAS IF - ELSE
+    echo "<hr>";
+
+    $a = 10;
+    $b = 5;
+    if ($a > $b){
+    	echo $a." es mayor que ".$b;
+    }
+    else {
+    	echo $a." no es mayor que ".$b;
+    }
+
+    // SECCION 5: TRABAJAR CON ARRAYS
+    echo "<hr>";
+
+    // Ordenar un Array e imprimirlo
+    $alum = array ("Gerard","Juan","Fran","Alba","Ana");
+    sort ($alum);
+    foreach ($alum as $key => $val){
+    	echo "alum [" .$key . "] =". $val . "<br>"; 
+    }
      
-  }
+
+
+
+     
+   }
 }
+
+// Objeto que llama a nuestra clase
 $miObjeto = new miClase();
+
 ?>
+
 ```
