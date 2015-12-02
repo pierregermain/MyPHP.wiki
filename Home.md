@@ -1,5 +1,21 @@
 Welcome to the MyPHP wiki!
 
+# Creación del primer fichero
+
+Recomendable:
+
+```
+<?php?>
+```
+Posible:
+
+```
+<?
+
+?>
+```
+
+Por defecto Apache carga automáticamente los `index.php`
 
 # Creación de Clases e instanciar Objetos
 
