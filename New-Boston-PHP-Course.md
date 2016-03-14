@@ -34,5 +34,5 @@ $ docker run -d -p 80:80 --name my-apache-php-app -v "$PWD":/var/www/html php:5.
 ```
 
 Si no va
-
+https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-and-phpmyadmin-with-docker-compose-on-ubuntu-14-04
 http://www.newmediacampaigns.com/blog/docker-for-php-developers
