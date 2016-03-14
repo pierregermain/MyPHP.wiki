@@ -18,6 +18,7 @@ Creamos el fichero `DockerFile`
 
 ```
 FROM php:5.6-apache
+COPY config/php.ini /usr/local/etc/php/
 COPY `~/webapps/bostonphp /var/www/html/
 ```
 
@@ -27,3 +28,7 @@ docker build -t my-php-app .
 docker run -it --rm --name bostonphp bostonphpapp
 ```
 
+Sin Docker file
+```
+$ docker run -d -p 80:80 --name my-apache-php-app -v "$PWD":/var/www/html php:5.6-apache
+```
