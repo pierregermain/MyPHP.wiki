@@ -11,25 +11,32 @@ Source: https://www.youtube.com/playlist?list=PL442FA2C127377F07
 
 Al contrario de lo normal (es instalar LAMP), voy a seguir este tutorial usando docker.
 
-https://hub.docker.com/_/php/
+[hub.docker.com/_/php/](https://hub.docker.com/_/php/)
 
-Creamos carpeta `~/webapps/bostonphp`
-Creamos el fichero `Dockerfile` (*case-sensitive*)
+ - Creamos carpeta `~/webapps/bostonphp`
+ - Creamos el fichero `Dockerfile` (*case-sensitive*)
+ - Creamos carpeta `src` que guarda nuestro código php.
+ - Creamos fichero `index.php` dentro de la carpeta `src`.
 
 ```
 [bostonphp] cat Dockerfile 
 FROM php:5.6-apache
 COPY src /var/www/html/
 ```
-Cramos carpeta `src` que guarda nuestro código php.
-Creamos fichero `01-echo.php` dentro de la carpeta `src`.
+
+```
+[src] cat index.php 
+<?php
+echo '<strong>hola mundo</strong>';
+?>
+```
 
 Ficheros que tenemos hasta ahora:
 ```
 [bostonphp] 
 ├── Dockerfile
 └── src
-    └── 01-echo.php
+    └── index.php
 ```
 
 Desde la misma carpeta ejecutamos
@@ -37,3 +44,5 @@ Desde la misma carpeta ejecutamos
 docker build -t boston-php-app .
 docker run -it --rm --name bostonphp boston-php-app
 ```
+
+Con nuestro navegador nos vamos a la IP del contenedor, y voila, debe salir el mensaje **Hola Mundo**
