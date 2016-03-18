@@ -13,10 +13,14 @@ Al contrario de lo normal (es instalar LAMP), voy a seguir este tutorial usando 
 
 [hub.docker.com/_/php/](https://hub.docker.com/_/php/)
 
- - Creamos carpeta `~/webapps/bostonphp`
- - Creamos el fichero `Dockerfile` (*case-sensitive*)
- - Creamos carpeta `src` que guarda nuestro código php.
- - Creamos fichero `index.php` dentro de la carpeta `src`.
+Creamos el siguiente sistema de directorios/ficheros
+
+```
+[bostonphp] 
+├── Dockerfile
+└── src
+    └── index.php
+```
 
 ```
 #Dockerfile
@@ -29,14 +33,6 @@ COPY src /var/www/html/
 <?php
 echo '<strong>hola mundo</strong>';
 ?>
-```
-
-Ficheros que tenemos hasta ahora:
-```
-[bostonphp] 
-├── Dockerfile
-└── src
-    └── index.php
 ```
 
 Desde la misma carpeta ejecutamos
