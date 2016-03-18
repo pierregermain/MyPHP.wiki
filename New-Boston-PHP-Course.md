@@ -14,24 +14,26 @@ Al contrario de lo normal (es instalar LAMP), voy a seguir este tutorial usando 
 https://hub.docker.com/_/php/
 
 Creamos carpeta `~/webapps/bostonphp`
-Creamos el fichero `DockerFile`
+Creamos el fichero `Dockerfile` (*case-sensitive*)
 
 ```
+[bostonphp] cat Dockerfile 
 FROM php:5.6-apache
-COPY config/php.ini /usr/local/etc/php/
-COPY `~/webapps/bostonphp /var/www/html/
+COPY src /var/www/html/
+```
+Cramos carpeta `src` que guarda nuestro código php.
+Creamos fichero `01-echo.php` dentro de la carpeta `src`.
+
+Ficheros que tenemos hasta ahora:
+```
+[bostonphp] 
+├── Dockerfile
+└── src
+    └── 01-echo.php
 ```
 
 Desde la misma carpeta ejecutamos
 ```
-docker build -t my-php-app .
-docker run -it --rm --name bostonphp bostonphpapp
+docker build -t boston-php-app .
+docker run -it --rm --name bostonphp boston-php-app
 ```
-
-Sin Docker file
-```
-$ docker run -d -p 80:80 --name my-apache-php-app -v "$PWD":/var/www/html php:5.6-apache
-```
-
-Si no va
-https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-and-phpmyadmin-with-docker-compose-on-ubuntu-14-04
