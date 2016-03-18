@@ -19,13 +19,13 @@ Al contrario de lo normal (es instalar LAMP), voy a seguir este tutorial usando 
  - Creamos fichero `index.php` dentro de la carpeta `src`.
 
 ```
-[bostonphp] cat Dockerfile 
+#Dockerfile
 FROM php:5.6-apache
 COPY src /var/www/html/
 ```
 
 ```
-[src] cat index.php 
+#index.php 
 <?php
 echo '<strong>hola mundo</strong>';
 ?>
