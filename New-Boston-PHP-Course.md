@@ -52,3 +52,10 @@ Ahora que ya esta funcionando podemos usar el siguiente comando *run* para que a
 ```
  docker run -it --rm -v ~/webapps/bostonphp/src:/var/www/html/:rw --name bostonphp boston-php-app
  ```
+
+# Creando tu primer fichero PHP
+
+ - Dependiendo de cómo instalas apache tu directorio donde guardas los ficheros php estará en una ruta o en otra. En nuestro caso el directorio webapps es */var/www/html*. A partir de ahora voy a llamar a esa ruta nuestro webapps.
+ - Muchas veces a dicho directorio también se le da el nombre de *htdocs*. En nuestro caso hemos configurado docker para que use el directorio */var/www/html*.
+ - Vamos a crear un fichero nuevo llamada *mi-primer-fichero.php* en nuestro directorio de webapps. Recordemos que dicho fichero estará en *bostonphp/src* que se corresponde con */var/www/html* en nuestro docker
+ - 
