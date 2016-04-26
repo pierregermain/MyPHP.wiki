@@ -50,7 +50,7 @@ class Ejemplo
 requiere 'Ejemplo.php';
 
 $ejemplo = new \Pierre\Ejemplo(); 
-// También se puede usar 
+// También se podría usar 
 $ejemplo = new $Pierre/Ejemplo();
 ```
 
@@ -61,6 +61,8 @@ $ejemplo = new $Pierre/Ejemplo();
 
 requiere 'Ejemplo.php';
 use \Pierre\Ejemplo();
+// También se podría usar
+use Pierre/Ejemplo();
 
 $ejemplo = Ejemplo();
 ```
