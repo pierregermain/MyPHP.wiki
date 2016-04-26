@@ -18,6 +18,7 @@ Para usar esta clase sin namespace
 
 ```
 <?php
+
 requiere 'Ejemplo.php';
 $ejemplo = new Ejemplo();
 ```
@@ -45,6 +46,7 @@ class Ejemplo
 
 ```
 <?php
+
 requiere 'Ejemplo.php';
 
 $ejemplo = new \Pierre\Ejemplo(); 
@@ -56,6 +58,7 @@ $ejemplo = new $Pierre/Ejemplo();
 
 ```
 <?php
+
 requiere 'Ejemplo.php';
 use \Pierre\Ejemplo();
 
@@ -66,6 +69,7 @@ $ejemplo = Ejemplo();
 
 ```
 <?php
+
 requiere 'Ejemplo.php';
 use \Pierre\Ejemplo() as SuperEjemplo;
 // También se podría usar
