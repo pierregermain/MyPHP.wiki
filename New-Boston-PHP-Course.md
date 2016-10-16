@@ -299,7 +299,7 @@ if ($text=='Algo'){
 $number = 10;
 
 if ($number == 11){
-  echo 'es 11<br>';//esto se imprime
+  echo 'es 11<br>';//esto no se imprime
 } else if ($number == 10){
   echo 'es 10<br>';//esto se imprime
 }
@@ -383,7 +383,7 @@ if ($num1 == $num2){
   echo 'igual';
 }
 
-//Desigualdad
+// Desigualdad
 if ($num1 != $num2){
   echo ',desigual bonito';
 }
@@ -451,4 +451,53 @@ $sum = (6 + 2) / 2;
 
 echo $sum;// 4
 ```
+
+#14 Operadores Lógicos
+
+```
+
+<?php
+
+$max = 1000;
+$min = 500;
+
+// Hacer pruebas con este valor
+$num = 599;
+
+// AND
+// a la antigua
+if ($num > $min AND $num < $max){
+  echo 'O';
+}
+
+// a la nueva
+if ($num > $min && $num < $max){
+  echo 'K';
+}
+
+// OR
+// a la antigua
+if ($num == $min OR $num == $max){
+  echo 'oh';
+}
+
+// a la nueva
+if ($num == $min || $num == $max){
+  echo 'key';
+}
+
+// NOT
+if (!($num == 599)){
+  echo ',it is not 599';
+}
+else {
+  echo ',it is 599';
+}
+
+?>
+
+```
+
+#15 Igualdades Triples
+
 
