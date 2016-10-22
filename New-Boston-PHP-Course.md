@@ -179,7 +179,7 @@ echo $text;
 
   *Parse error: syntax error, unexpected 'echo' (T_ECHO) in /var/www/html/06-errores.php on line 5*
 
-## Error Reporting (Segunda parte)
+## TODO Error Reporting (Segunda parte)
 
 Meter en el php.ini:
 
@@ -194,7 +194,7 @@ Meter en el php.ini:
 
  - En Producción deberíamos tener todo esto desactivado
 
-### Elegir Error Reporting desde el fichero a ser ejecutado
+### TODO Elegir Error Reporting desde el fichero a ser ejecutado
 
 A mi esto NO me ha funcionado.
 
