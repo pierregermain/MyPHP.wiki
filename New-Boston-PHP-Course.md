@@ -542,6 +542,96 @@ while ($num > 0){
 ?>
 ```
 
-# 17 
+# 17 bucle do while
+
+```
+<?php
+
+$num = 10;
+$false = 0;
+
+// siempre se ejecuta el do antes del while
+do{
+  echo "Hello $num<br>";
+  $num--;
+} while ($num > 0);
+
+
+// esto se ejecuta una vez ya que 0 es false
+do{
+  echo "Adios $num<br>";
+} while ($false);
+
+?>
+```
+
+# 18 bucle for
+
+```
+<?php
+
+// for $num = 9, while $num is >=0 do $num--
+for ($num = 9; $num >= 0; $num--) {
+  echo $num.'<br>';
+}
+
+?>
+```
+
+# 19 switch
+
+```
+<?php
+
+$num = 3;
+
+// Ejemplo 1 sin default
+switch ($num) {
+
+  case 2:
+    echo 'dos';
+  break;
+
+  case 3:
+    echo 'tres<br>';
+  break;
+
+  case 4:
+    echo 'cuatro';
+  break;
+}
+
+// Ejemplo 2 con default
+switch ($num) {
+  case 1:
+    echo 'uno';
+  break;
+
+  case 2:
+    echo 'dos';
+  break;
+
+  default:
+    echo 'no encontrado<br>';
+  break;
+}
+
+// Ejemplo 3 sin break
+switch ($num) {
+  case 2:
+  case 3:
+    echo 'es dos o tres';
+  break;
+
+  default:
+    echo 'no encontrado';
+  break;
+}
+?>
+
+```
+
+#20 funciones die y exit (T29)
+
 
 
