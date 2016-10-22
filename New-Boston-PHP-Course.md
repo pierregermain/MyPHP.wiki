@@ -668,8 +668,14 @@ if ($num == 4){
   echo 'mundo<br>';
 }
 
-// TODO EJEMPLOS mas realistas
+```
+
+
+### TODO EJEMPLOS mas realistas
+
+```
 // Ejemplo de mensaje de error por defecto
+
 if ($num == 5){
   mysql_connect('localhost','my-user','my-pwd');
 }
