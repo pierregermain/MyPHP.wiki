@@ -71,7 +71,7 @@ echo " Hola Mundo
 ?>
 ```
 
-## Sintaxis Creación del primer fichero
+### Sintaxis Creación del primer fichero
 
 Recomendable:
 
