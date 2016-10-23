@@ -2,14 +2,14 @@ Basado en el curso de The New Boston PHP Course
 
 Liga: https://www.youtube.com/playlist?list=PL442FA2C127377F07
 
-# 1 - Introducción a PHP
+# Introducción a PHP
 
  - Recursive acronym for *PHP: Hypertext Preprocessor*
  - Compilado por parte del servidor: El usuario no puede ver el código
  - www.php.net/manual/en tiene un buen buscador de funciones, etc.
  - Intérprete: *Zend Engine* escrito en C, Software Libre
 
-# 2 - Docker y PHP
+## i)Docker y PHP
 
 Al contrario de lo normal (es instalar LAMP/MAMP/WAMP), voy a seguir este tutorial usando docker.
 
@@ -55,7 +55,7 @@ Ahora que ya esta funcionando podemos usar el siguiente comando *run* para que a
  docker run -it --rm -v ~/webapps/bostonphp/src:/var/www/html/:rw --name bostonphp boston-php-app
  ```
 
-# Creando tu primer fichero PHP
+## ii) Creando tu primer fichero PHP
 
  - Dependiendo de cómo instalas apache tu directorio donde guardas los ficheros php estará en una ruta o en otra. En nuestro caso el directorio webapps es */var/www/html*. A partir de ahora voy a llamar a esa ruta nuestro webapps.
  - Muchas veces a dicho directorio también se le da el nombre de *htdocs*. En nuestro caso hemos configurado docker para que use el directorio */var/www/html*.
