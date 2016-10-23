@@ -1,4 +1,6 @@
-Source: https://www.youtube.com/playlist?list=PL442FA2C127377F07
+Basado en el curso de The New Boston PHP Course
+
+Liga: https://www.youtube.com/playlist?list=PL442FA2C127377F07
 
 # 1 - Introducción a PHP
 
