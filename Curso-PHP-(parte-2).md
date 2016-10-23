@@ -275,17 +275,57 @@ echo '<br>';
 
 #25 - 5 Más Funciones de String
 
-```
-// TODO rtrim, ltrim
+## rtrim y ltrim
 
-// TODO addslashes
+Vimos antes que *trim* nos sirve para recortar un string por los lados derechos e izquierdos. Si sólo queremos recortar un string por uno de los lados vamos a usar *rtrim* y *ltrim*
 
-// TODO htmlentities(addslashes($string));
-// TODO strip?slashes
-//https://www.youtube.com/watch?v=yx6VDuD5iXk&index=38&list=PL442FA2C127377F07
-
+Ejemplo
 
 ```
+<?php
+
+// Recorte con rtrim
+// Recortar espacios en blanco a la derecha
+
+echo $string = " Esto es un ejemplo de String.      ";
+echo '<br>';
+
+echo $longitud = strlen($string);
+echo '<br>';
+echo '<br>';
+
+echo $string = rtrim($string);
+echo '<br>';
+
+echo $longitud = strlen($string);
+echo '<br>';
+echo '<br>';
+
+// Recorte con ltrim
+// Recortar espacios en blanco a la derecha
+
+echo $string = " Esto es un ejemplo de String. ";
+echo '<br>';
+
+echo $longitud = strlen($string);
+echo '<br>';
+echo '<br>';
+
+echo $string = ltrim($string);
+echo '<br>';
+
+echo $longitud = strlen($string);
+echo '<br>';
+echo '<br>';
+?>
+```
+
+#25 - 6 Más Funciones de String
+
+## addslashes y stripslashes con htmlentities
+
+
+
 
 
 
