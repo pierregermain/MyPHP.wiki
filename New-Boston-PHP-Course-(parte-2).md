@@ -114,28 +114,28 @@ echo $string = 'Esto es ! ejemplo de String. .';
 echo '<br>';
 
 // Contar palabras
-echo $contador_palabras = str_word_count($string);
+echo str_word_count($string);
 echo '<br>';
 // Esto también cuanta palabras
-echo $contador_palabras = str_word_count($string,0);
+echo str_word_count($string,0);
 echo '<br>';
 
 // Contar palabras incluyendo carácteres especiales
-print_r ($contador_palabras = str_word_count($string,0,'.!'));
+echo 'Contar con carácteres especiales ';
+echo str_word_count($string,0,'.!');
 echo '<br>';
 
 // Producir un array cada elemento con 1 palabras
-print_r ($contador_palabras = str_word_count($string,1));
+print_r (str_word_count($string,1));
 echo '<br>';
 
-
 // Producir un array, cada índice nos indica la posición de la palabra
-print_r ($contador_palabras = str_word_count($string,2));
+print_r (str_word_count($string,2));
 echo '<br>';
 
 // Producir un array, cada índice nos indica la posición de la palabra
 // Incluir además carácteres especiales
-print_r ($contador_palabras = str_word_count($string,2,'.!'));
+print_r (str_word_count($string,2,'.!'));
 echo '<br>';
 
 ?>
@@ -144,3 +144,36 @@ echo '<br>';
 
 ## 25-2 
 
+```
+<?php
+
+echo $string = 'Esto es un ejemplo de String!';
+echo '<br>';
+
+// Mezclar los carácteres del string
+// Cada vez que recargas la página te genera una nueva mezcla
+echo str_shuffle($string);
+echo '<br>';
+
+// Generador de contraseñas
+$pwd = '1234567890qwertyuiopasdfghjklzxcvbnm!@$%&*';
+$pwd = str_shuffle($pwd);
+echo $pwd.'<br>';
+
+// Cortar un string desde la posición cero, de longitud 12
+$pwd = substr($pwd,0,12);
+echo $pwd;
+echo '<br>';
+
+// Obtener la longitud de un string
+echo strlen($pwd);
+echo '<br>';
+
+// Cortar un string por la mitad desde la posición cero
+$pwd = substr($pwd,0,strlen($pwd)/2);
+echo $pwd;
+echo '<br>';
+
+
+?>
+```
