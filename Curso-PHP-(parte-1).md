@@ -9,7 +9,7 @@ Liga: https://www.youtube.com/playlist?list=PL442FA2C127377F07
  - www.php.net/manual/en tiene un buen buscador de funciones, etc.
  - Intérprete: *Zend Engine* escrito en C, Software Libre
 
-## i)Docker y PHP
+## i) Docker y PHP
 
 Al contrario de lo normal (es instalar LAMP/MAMP/WAMP), voy a seguir este tutorial usando docker.
 
