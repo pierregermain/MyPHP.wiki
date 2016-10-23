@@ -142,7 +142,7 @@ echo '<br>';
 
 ``` 
 
-## 25-2 
+## 25-2 Generador de contraseñas
 
 ```
 <?php
@@ -177,3 +177,119 @@ echo '<br>';
 
 ?>
 ```
+
+## 25-3 Ver similitud de Strings
+
+```
+<?php
+
+// Vamos a ver ejemplos para ver similitud entre Strings.
+
+// Ejemplo 1
+echo $s1 = 'Hola, me llamo Pierre y estoy repasando la teoría de PHP.';
+echo '<br>';
+echo $s2 = 'Hey, soy Ely y estoy durmiendo ahora mismo en la cama que tengo mucho sueño';
+echo '<br>';
+
+similar_text($s1,$s2,$resultado);
+
+echo $resultado.'<br><br>';
+
+// Ejemplo 2
+
+echo $s1 = 'Hola, me llamo Pierre y estoy repasando la teoría de PHP.';
+echo '<br>';
+echo $s2 = 'Hola, me llamo Pierre Willfried y estoy estudiando la PHP.';
+echo '<br>';
+
+similar_text($s1,$s2,$resultado);
+
+echo $resultado.'<br><br>';
+
+// Ejemplo 3
+
+echo $s1 = 'Hola';
+echo '<br>';
+echo $s2 = 'Hola, me llamo Pierre Willfried y estoy estudiando la PHP.';
+echo '<br>';
+
+similar_text($s1,$s2,$resultado);
+
+echo $resultado.'<br><br>';
+
+// Ejemplo 4
+
+echo $s1 = 'Hola, me llamo Pierre y estoy repasando la teoría de PHP.';
+echo '<br>';
+echo $s2 = 'Hola, me llamo Pierre W y estoy repasando la teoría PHP.';
+echo '<br>';
+
+similar_text($s1,$s2,$resultado);
+
+echo $resultado.'<br><br>';
+?>
+```
+
+## 25-4 trim
+
+```
+// Vamos a ver ejemplos para ver similitud entre Strings.
+
+// Ejemplo 1
+// Recortar espacios en blanco al princpio y al fin del String
+
+echo $string = " Esto es un ejemplo de String. ";
+echo '<br>';
+
+echo $longitud = strlen($string);
+echo '<br>';
+echo '<br>';
+
+echo $string = trim($string);
+echo '<br>';
+
+echo $longitud = strlen($string);
+echo '<br>';
+echo '<br>';
+
+// Ejemplo 2
+// Quitar carácteres desde el princpio y fin
+
+echo $string = " XXX tiene un carácter en blanco al principio  pero no al final XXX";
+echo '<br>';
+
+// Esto no quita el 'Esto' ya que hay un carácter en blanco al principio
+echo $string = trim($string,'XXX');
+echo '<br>';
+echo '<br>';
+
+// Ejemplo 3
+// Quitar carácteres desde el princpio y fin
+
+echo $string = "XXX no tiene carácter blanco ni al principio ni al fin XXX";
+echo '<br>';
+
+// Esto no quita el 'Esto' ya que hay un carácter en blanco al principio
+echo $string = trim($string,'XXX');
+echo '<br>';
+echo '<br>';
+
+```
+
+
+#25 - 5 Más Funciones de String
+
+```
+// TODO rtrim, ltrim
+
+// TODO addslashes
+
+// TODO htmlentities(addslashes($string));
+// TODO strip?slashes
+//https://www.youtube.com/watch?v=yx6VDuD5iXk&index=38&list=PL442FA2C127377F07
+
+
+```
+
+
+
