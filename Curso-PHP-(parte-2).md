@@ -48,10 +48,12 @@ function nombre_funcion () {
 
 echo nombre_funcion();
 
+```
+
 # 24 Variables Globales y Funciones (t33)
 
 
-
+```
 
 // Ejemplo 2
 
