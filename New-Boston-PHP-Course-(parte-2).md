@@ -72,3 +72,5 @@ echo div(add($x,$y),$x);
 
 ```
 
+#24 Variables Globales y Funciones
+
