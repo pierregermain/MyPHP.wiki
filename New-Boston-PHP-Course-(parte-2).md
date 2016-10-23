@@ -1,4 +1,4 @@
-# 21 Funciones (t30)
+# 21 Funciones
 
 Ejemplo de Hola Mundo
 
