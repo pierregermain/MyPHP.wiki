@@ -105,3 +105,42 @@ tu_ip_global();
 
 # 25 Funciones Strings
 
+## 25-1 Contar Palabras
+
+```
+<?php
+
+echo $string = 'Esto es ! ejemplo de String. .';
+echo '<br>';
+
+// Contar palabras
+echo $contador_palabras = str_word_count($string);
+echo '<br>';
+// Esto también cuanta palabras
+echo $contador_palabras = str_word_count($string,0);
+echo '<br>';
+
+// Contar palabras incluyendo carácteres especiales
+print_r ($contador_palabras = str_word_count($string,0,'.!'));
+echo '<br>';
+
+// Producir un array cada elemento con 1 palabras
+print_r ($contador_palabras = str_word_count($string,1));
+echo '<br>';
+
+
+// Producir un array, cada índice nos indica la posición de la palabra
+print_r ($contador_palabras = str_word_count($string,2));
+echo '<br>';
+
+// Producir un array, cada índice nos indica la posición de la palabra
+// Incluir además carácteres especiales
+print_r ($contador_palabras = str_word_count($string,2,'.!'));
+echo '<br>';
+
+?>
+
+``` 
+
+## 25-2 
+
