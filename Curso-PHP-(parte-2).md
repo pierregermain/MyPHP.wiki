@@ -48,13 +48,6 @@ function nombre_funcion () {
 
 echo nombre_funcion();
 
-```
-
-# 24 Variables Globales y Funciones (t33)
-
-
-```
-
 // Ejemplo 2
 
 function add($a,$b){
@@ -71,6 +64,7 @@ $y = 4;
 // ($x + $y)/ $x
 echo div(add($x,$y),$x);
 ?>
+
 
 ```
 
