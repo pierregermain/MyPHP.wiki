@@ -70,6 +70,24 @@ Ahora que ya esta funcionando podemos usar el siguiente comando *run* para que a
 echo " Hola Mundo
 ?>
 ```
+
+## Sintaxis Creación del primer fichero
+
+Recomendable:
+
+```
+<?php?>
+```
+Posible:
+
+```
+<?
+
+?>
+```
+
+Por defecto Apache carga automáticamente los `index.php`
+
 # 00 Función phpinfo
 
 Usando este fichero podemos ver toda la información relacionada con nuestra instancia de PHP.
