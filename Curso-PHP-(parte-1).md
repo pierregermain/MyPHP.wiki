@@ -1,3 +1,5 @@
+**Nota: Todo esto ya esta en source**
+
 Basado en el curso de The New Boston PHP Course
 
 Liga: https://www.youtube.com/playlist?list=PL442FA2C127377F07
