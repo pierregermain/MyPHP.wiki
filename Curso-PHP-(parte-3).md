@@ -24,13 +24,11 @@ Son arrays dentro de arrays. Vamos a seguir con nuestro ejemplo de comidas. Vamo
 
 Vamos a ver cómo recorrar nuestro array multidemensional con dos bucles for each.
 
-# 27 Include y Requiere (T42)
-
-## 27 - 1 Include
+# 27 Include 
 
  - Con el include podemos meter en nuestra página otras páginas.
 
-## 27 - 2 Requiere
+# 28 Requiere (T42)
 
 
 
