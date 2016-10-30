@@ -16,6 +16,34 @@ En los arrays anteriores vimos que los índices son número naturales del 0 al i
 En los arreglos asociativos podemos denominar los índices con la información que nosotros queramos.
 En nuestro ejemplo cada índice va a ser una comida y el contenido será un día de la semana
 
+## 26 - 3 Arrays Multidimensionales
+
+Son arrays dentro de arrays. Vamos a seguir con nuestro ejemplo de comidas. Vamos a dividir la comida en saludable e insaludable
+
+## 26 - 4 Recorrer un Arreglo con for each
+
+Vamos a ver cómo recorrar nuestro array multidemensional con dos bucles for each.
+
+# 27 Include y Requiere (T42)
+
+## 27 - 1 Include
+
+ - Con el include podemos meter en nuestra página otras páginas.
+
+## 27 - 2 Requiere
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
