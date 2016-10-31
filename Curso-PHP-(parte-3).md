@@ -30,7 +30,16 @@ Vamos a ver cómo recorrar nuestro array multidemensional con dos bucles for eac
 
 # 28 Requiere (T42)
 
+ - Sirve para asegurarse de que cierto fichero exista.
+ - Al contrario del include, el requiere se para de ejecutar si no encuentra el fichero.
 
+# 29 Include once (T43)
+
+(...)
+
+# 30 Require once
+
+(...)
 
 
 
