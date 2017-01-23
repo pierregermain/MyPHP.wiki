@@ -55,6 +55,11 @@ Ahora que ya esta funcionando podemos usar el siguiente comando *run* para que a
 
 ```
  docker run -it --rm -v ~/webapps/bostonphp/src:/var/www/html/:rw --name bostonphp boston-php-app
+
+ó
+
+ docker run -it --rm -v ~/webapps/MyPHP/bostonphp/src:/var/www/html/:rw --name bostonphp boston-php-app
+
  ```
 
 ## ii) Creando tu primer fichero PHP
