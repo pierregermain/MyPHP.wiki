@@ -1,6 +1,8 @@
 Welcome to the MyPHP wiki!
 
+# Tutorial de PHP Basado en el Boston Course
 
+Ver https://github.com/pierregermain/MyPHP/tree/master/bostonphp
 
 # Creación de Clases e instanciar Objetos
 
