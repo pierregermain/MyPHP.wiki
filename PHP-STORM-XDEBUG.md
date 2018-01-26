@@ -1,4 +1,4 @@
-![asdf](blob/master/img/bookmark.png)
+![asdf](/blob/master/img/bookmark.png)
 
 
 ## Do some bookmarks (Firefox or Chrome):
