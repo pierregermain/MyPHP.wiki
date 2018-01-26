@@ -1,3 +1,5 @@
+![asdf](./images/bookmark.png)
+
 Do some bookmarks (Firefox or Chrome):
 
 Bookmark Debug:
