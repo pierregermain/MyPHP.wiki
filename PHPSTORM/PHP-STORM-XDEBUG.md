@@ -1,4 +1,4 @@
-![asdf](./images/bookmark.png)
+![asdf](./images/bookmarks.png)
 
 Do some bookmarks (Firefox or Chrome):
 
