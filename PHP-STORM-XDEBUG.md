@@ -27,7 +27,9 @@ Debugger: XDEBUG
 
 ![config1](server-config.png)
 
-Optional: Use Path Mapping (you shouldn't need this)
+Optional: Use Path Mapping:
+
+
 
 
 ## Step 2. Insert a break in the code
