@@ -8,12 +8,13 @@ Go to Menu > Run > Edit Configurations:
 Server: Vagrant
 IDE Key: PHPSTORM
 ```
+![config2](run-debug.png)
+
 
 ### Step 1.1: Config PHPSTORM Vagrant Server
 
 Press the Add Button > Select PHP Remote Debug
 
-![config1](server-config.png)
 
 Add a Server with the "..." Icon with this information:
 
@@ -23,7 +24,9 @@ Host: 192.168.56.105
 Port: 80
 Debugger: XDEBUG
 ```
-![config2](run-debug.png)
+
+![config1](server-config.png)
+
 
 ## Step 2. Insert a break in the code
 
