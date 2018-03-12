@@ -50,7 +50,7 @@ javascript:(/** @version 0.5.2 */function() {document.cookie='XDEBUG_SESSION='+'
 javascript:(/**%20@version%200.5.2%20*/function()%20{document.cookie='XDEBUG_SESSION='+''+';expires=Mon,%2005%20Jul%202000%2000:00:00%20GMT;path=/;';})()
 ```
 
-###### Bookmar Debug this page:
+###### Bookmark Debug this page:
 
 ```
 javascript:(/** @version 0.5.2 */function() {document.cookie='XDEBUG_SESSION='+'PHPSTORM'+';path=/;';document.location.reload();document.cookie='XDEBUG_SESSION='+''+';expires=Mon, 05 Jul 2000 00:00:00 GMT;path=/;';})()
