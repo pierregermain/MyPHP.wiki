@@ -1,16 +1,35 @@
 # Steps:
 
-## 1. Config Phpstorm
+## Step 1: Config PHPSTORM Debugger
+
+Go to Menu > Run > Edit Configurations:
+
+```
+Server: Vagrant
+IDE Key: PHPSTORM
+```
+
+### Step 1.1: Config PHPSTORM Vagrant Server
+
+Press the Add Button > Select PHP Remote Debug
 
 ![config1](server-config.png)
 
+Add a Server with the "..." Icon with this information:
+
+```
+Name: Vagrant
+Host: 192.168.56.105
+Port: 80
+Debugger: XDEBUG
+```
 ![config2](run-debug.png)
 
-## 2. Insert breaks in the code
+## Step 2. Insert a break in the code
 
-## 3. Disable Firewall!
+## Step 3. Disable Firewall (Optional)
 
-## 4. Create cookies for Firefox or Chrome:
+## Step 4. Create cookies / bookmarks for Firefox or Chrome:
 
 ![bookmarks](bookmarks.png)
 
