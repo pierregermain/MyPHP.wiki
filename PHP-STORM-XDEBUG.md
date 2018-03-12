@@ -29,7 +29,10 @@ Debugger: XDEBUG
 
 Optional: Use Path Mapping:
 
-
+```
+File:/home/pierre/webapps/webroot
+Absolute path on server: /home/vagrant/public_html/webroot
+```
 
 
 ## Step 2. Insert a break in the code
