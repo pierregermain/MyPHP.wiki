@@ -4,6 +4,8 @@
 
 Go to Menu > Run > Edit Configurations:
 
+ - Press "+" and select "PHP Remote Debug"
+
 ```
 Server: Vagrant
 IDE Key: PHPSTORM
