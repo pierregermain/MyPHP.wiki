@@ -1,3 +1,21 @@
+## Get Composer
+
+1. Install composer
+
+ https://getcomposer.org/download/
+
+  - Es importante meterlo en `bin`
+  - Es importante poder ejecutar composer haciendo `composer` en vez de composer.phar
+
+2. Instalar drupal
+
+Para instalar en `~/webapps/some-dir` hacemos
+
+```
+cd webapps;
+composer create-project drupal-composer/drupal-project:8.x-dev some-dir --stability dev --no-interaction
+```
+
 ## To install new module
 
 ```
