@@ -1,5 +1,18 @@
 Welcome to the MyPHP wiki!
 
+# MINT LAMP Express Install / Test
+
+```
+sudo apt install apache2
+sudo apt install mysql-server
+sudo apt install php7.0 libapache2-mod-php7.0 php7.0-mysql php7.0-curl php7.0-json 
+sudo service apache2 restart
+cd /var/www/html/
+chown pierre .
+echo '<?php phpinfo(); ?>' > info.php
+```
+Go to http://localhost/info.php
+
 # Tutorial de PHP Basado en el Boston Course
 
 Ver https://github.com/pierregermain/MyPHP/tree/master/bostonphp
