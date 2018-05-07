@@ -9,6 +9,7 @@ sudo apt install php7.0 libapache2-mod-php7.0 php7.0-mysql php7.0-curl php7.0-js
 sudo service apache2 restart
 cd /var/www/html/
 chown pierre .
+mv index.html index2.html
 echo '<?php phpinfo(); ?>' > info.php
 ```
 Go to http://localhost/info.php
