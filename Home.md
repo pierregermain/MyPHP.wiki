@@ -17,10 +17,6 @@ Go to http://localhost/info.php
 Basic Commands:
 https://manpages.debian.org/stretch/apache2/index.html
 
-# Tutorial de PHP Basado en el Boston Course
-
-Ver https://github.com/pierregermain/MyPHP/tree/master/bostonphp
-
 # Creación de Clases e instanciar Objetos
 
 ```
