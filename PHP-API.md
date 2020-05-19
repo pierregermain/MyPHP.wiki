@@ -9,19 +9,24 @@ if(isset($name)) {
 
 ## unset
 
-unset($data1, $data1);
+```
+unset($data1, $data2);
+```
 
 ## is_null
 
+```
 if (is_null($value)) {
   $value = new DateTime('today');
 }
+```
 
 See also is_int, is_numeric, is_string, is_object, is_bool, is_float, is_array
 
 # Strings
 
 ## Length and position
+
 ```
 $string = 'abc cddef ';
 echo strlen($string);
@@ -29,6 +34,7 @@ echo strlen($string);
 $find = 'cd';
 $pos = strpos($string, $find);
 ```
+
 ## Remove vocals
 
 ```
@@ -48,7 +54,8 @@ $rest = substr("abcdef", -4, -3); // "cba"
 
 ## substr_replace
 
-mixed substr_replace ($string, $replacement, $start, [$length])
+`mixed substr_replace ($string, $replacement, $start, [$length])`
+
 
 ```
 
