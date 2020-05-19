@@ -1,10 +1,8 @@
-Desde la barra de comandos
+# php info
 
 ```
 php --ini
 ```
-
-memory_limit = 128M
 
 # More Memory
 ```
