@@ -180,3 +180,18 @@ $miObjeto = new miClase();
      
 ```
 
+# Obtener key y valor del primer elemento de un array
+
+```
+$array = array(
+    'first' => 123,
+    'second' => 456,
+    'last' => 789, 
+);
+
+reset($array);      // Place pointer on the first element of the array
+$value = current($array);  // Get the value of the first element of the array
+$key = key($array); // Get the key of the current element of the array
+
+var_dump($key);
+```
