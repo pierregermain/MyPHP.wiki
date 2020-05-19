@@ -31,15 +31,15 @@ class miClase
 $miObjeto = new miClase();
 ?>
 ```
-  - *__construct* se ejecuta automáticamente
+  - `__construct` se ejecuta automáticamente
 
 # Variables
 
 ```
 
     // Variables
-    $nombre = "juan";// String
-    $edad = "13"; // Entero
+    $nombre = "juan"; // String
+    $edad = 13; // Entero
     $meses = "15.5"; // Decimales
     
     echo "nombre:".$nombre."<br>";
