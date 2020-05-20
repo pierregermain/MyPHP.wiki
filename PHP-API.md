@@ -56,13 +56,45 @@ $rest = substr("abcdef", -4, -3); // "cba"
 
 `mixed substr_replace ($string, $replacement, $start, [$length])`
 
+Reemplaza desde posición 3 hasta posición 3 + 4 por '123'
 
 ```
+echo substr_replace("ABCDEFGH", '123', 3, 4);
+```
+## substr_count
 
 ```
+$text = 'Drupal community is the best of Drupal';
+echo substr_count($text, 'Drupal');
+// Devuelve 2
+```
 
+## strstr
+```
+$email = 'name@example.com';
+$domain = strstr($email, '@');
+echo $domain; // devuelve @example.com
+```
 
+## printf, sprintf
 
+`string sprintf ($format, $args);`
+
+```
+$user = 'Pierre';
+$subject = "Drupal 8"
+$format = '%d loves %s';
+$res = sprintf($format, $user, $subject);
+// Pierre loves Drupal 8
+```
+
+## strtolower, strtoupper, ucfirst y ucwords
+
+`string strtolower ($cadena)`
+
+## trim, ltrim y rtrim
+quita espacios etc.
+`string trim ($cadena, [$character_mask])`
 
 
 
