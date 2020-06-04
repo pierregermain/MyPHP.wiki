@@ -96,6 +96,16 @@ $res = sprintf($format, $user, $subject);
 quita espacios etc.
 `string trim ($cadena, [$character_mask])`
 
+# Funciones de array
+
+ - array_push($a,'value');
+ - implode(', ',$a);
+ - explode(',',$a);
+ - count($a);
+ - sort($a); rsort($a); asort($a); ksort($a); krsort($a);
+ - print_r($a);
+ - in_array('value',$a);
+ - array_merge($a1, $a2, ...);
 
 
 
