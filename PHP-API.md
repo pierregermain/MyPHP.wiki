@@ -107,6 +107,14 @@ quita espacios etc.
  - in_array('value',$a);
  - array_merge($a1, $a2, ...);
 
+# Funciones de fecha
+
+ - bool checkdate ($month, $day, $year);
+ - string date ($format, [$timestamp])
+ - int time();
+ - int mktime ($hora, $minuto, $segundos, $mes, $dia, $año);
+
+
 
 
 
