@@ -114,7 +114,26 @@ quita espacios etc.
  - int time();
  - int mktime ($hora, $minuto, $segundos, $mes, $dia, $año);
 
+# Funciones de acceso a ficheros
 
+```
+string getcwd()
+bool chdir ($directory)
+string basename ($path)
+string dirname ($path)
+int filesize ($filename)
 
+bool copy ($source_path, $dest_path)
+bool unlink ($filename)
 
+resource fopen ($filename, $mode)
+string fread ($handle, $length)
+También podemos utilizar la función feof(), que comprueba si el puntero ha llegado 
+fwrite() escribe en el fichero. 
+string fgets ($handle)
+string file_get_contents ($filename)
+int file_put_contents ($filename, $data, [$flag])
+podemos usar el flag FILE_APPEND como tercer parámetro
 
+bool file_exists ($filename)
+```
