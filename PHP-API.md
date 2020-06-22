@@ -121,19 +121,34 @@ string getcwd()
 bool chdir ($directory)
 string basename ($path)
 string dirname ($path)
+bool file_exists ($filename)
 int filesize ($filename)
 
+// Abrir fichero
+$handle = fopen($fichero, "r");
+// Leer fichero
+string fread ($handle, $length)
+
+// Leer todo el contenido del fichero sin abrirlo
+string file_get_contents ($filename)
+// Escribir fichero sin abrirlo
+int file_put_contents ($filename, $data, [$flag])
+// podemos usar el flag FILE_APPEND como tercer parámetro.
+```
+
+Ejemplo lectura línea a línea:
+
+```
+$fp = fopen($fichero, "r");
+$content = '';
+while (!feof($fp)) {
+ $content .= fgets($fp);// Linea a linea
+ $contentcsv = fgetcsv($fp); // Meter en array csv
+}
+```
+
+```
 bool copy ($source_path, $dest_path)
 bool unlink ($filename)
-
-resource fopen ($filename, $mode)
-string fread ($handle, $length)
-También podemos utilizar la función feof(), que comprueba si el puntero ha llegado 
 fwrite() escribe en el fichero. 
-string fgets ($handle)
-string file_get_contents ($filename)
-int file_put_contents ($filename, $data, [$flag])
-podemos usar el flag FILE_APPEND como tercer parámetro
-
-bool file_exists ($filename)
 ```
