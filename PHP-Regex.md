@@ -127,6 +127,12 @@ $string2 = "Drupal es un CMS";
 echo preg_match("/Drupal [0-9]+/", $string2); // Devuelve 0
 ```
 
+## {}
+```
+{3}. Se debe repetir 3 veces.
+{2,5}. Se debe repetir de 2 a 5 veces.
+{2,}. Se debe repetir 2 veces o más.
+```
 Example {}
 
 ```
