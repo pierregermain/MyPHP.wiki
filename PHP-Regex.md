@@ -1,0 +1,136 @@
+# Regex
+
+```
+$cadena = "abcdefghijklmnñopqrstuvwz";
+//buscamos 'abc'
+echo preg_match("/abc/", $cadena);
+// Devuelve 1
+```
+
+Nunca usaremos expresiones regulares para hacer búsquedas simples como estas.
+Para ello disponemos de las funciones strstr() o strpos().
+
+## Metachars
+```
+\ carácter de escape
+^ inicio de cadena
+$ final de cadena
+. cualquier carácter
+* cero o mas
++ uno o mas
+? cero o una
+|  alternar
+() agrupar
+[] clase de carácter
+{} número de veces
+```
+
+
+
+Example \
+
+```
+$cadena = "https://www.example.com";
+//buscamos 'https://'
+echo preg_match("/https:\/\//", $cadena);
+// Devuelve 1
+```
+
+Example ^ 
+
+```
+$cadena2 = "Consulta esta URL http://www.example.com";
+echo preg_match("/^http/", $cadena2);
+// Devuelve 0
+```
+
+Example $
+
+```
+$cadena = "abcdefghijklmnñopqrstuvwz";
+//buscamos z al final de la cadena
+echo preg_match("/z$/", $cadena);
+// Devuelve 1
+```
+Example .
+
+```
+$cadena = "abc";
+echo preg_match_all("/./", $cadena);
+// Devuelve 3
+```
+
+Example *
+
+```
+$string1 = "Drupal 8";
+echo preg_match("/Drupal *8/", $string1); // Devuelve 1
+
+$string4 = "Drupal .8";
+echo preg_match("/Drupal *8/", $string4); // Devuelve 0
+```
+
+Example +
+
+```
+$string2 = "Drupal8";
+echo preg_match("/Drupal +8/", $string2); // Devuelve 0
+$string3 = "Drupal
+8";
+echo preg_match("/Drupal +8/", $string3); // Devuelve 1
+```
+
+Example ?
+
+```
+$string2 = "Drupal8";
+echo preg_match("/Drupal ?8/", $string2); // Devuelve 1
+$string3 = "Drupal
+8";
+echo preg_match("/Drupal ?8/", $string3); // Devuelve 0
+```
+
+Example |
+
+```
+$string1 = "Drupal 8";
+echo preg_match("/7|8/", $string1); // Devuelve 1
+```
+
+Example ()
+
+```
+$string1 = "Drupal 8";
+echo preg_match("/Drupal (7|8)/", $string1); // Devuelve 1
+```
+
+## []
+
+```
+[a-z]. Cualquier carácter entre la a y la z minúsculas.
+[A-Z]. Cualquier carácter entre la A y la Z mayúsculas.
+[a-zA-Z]. Cualquier carácter entre la a y la z y entre la A y la Z.
+[a-zA-Z0-9_]. Cualquier carácter alfanumérico (letras y números) o guión bajo.
+[aeiou]. Cualquier vocal en minúscula.
+```
+
+Example [] +
+
+```
+$string1 = "Drupal 8";
+echo preg_match("/Drupal [0-9]/", $string1); // Devuelve 1
+
+$string2 = "Drupal es un CMS";
+echo preg_match("/Drupal [78]?/", $string2); // Devuelve 1
+
+$string2 = "Drupal es un CMS";
+echo preg_match("/Drupal [0-9]+/", $string2); // Devuelve 0
+```
+
+Example {}
+
+```
+$string1 = "Aab12345";
+echo preg_match("/^[A-Z][a-z]{2}[0-9]{3,}/", $string1);
+// Devuelve 1
+```  
