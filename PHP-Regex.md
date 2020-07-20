@@ -1,5 +1,7 @@
 # Regex
 
+Simple example:
+
 ```
 $cadena = "abcdefghijklmnñopqrstuvwz";
 //buscamos 'abc'
@@ -167,3 +169,46 @@ echo preg_match("/drupal/i", $string2); // Devuelve 1
 | \S  | [^ \t\n\r\f\v]  | Cualquier carácter que no es un espacio en blanco  |
 | \w | [a-zA-Z0-9_] | Cualquier carácter alfanumérico (+ guión bajo) |
 | \W| [^a-zA-Z0-9_] | Cualquier carácter no alfanumérico |
+
+## Regex functions
+
+### preg_match
+
+```
+int preg_match ($patron, $cadena, [$matches])
+```
+La función devuelve 1 si el patrón se encuentra dentro de la cadena, y 0 si no. Devuelve FALSE si ocurrió un error. El parámetro optativo $matches, pasado por referencia, devuelve un array con la ocurrencia encontrada.
+
+```
+$cadena = "aEbcdsdHsuaakSnaeeS";
+
+//busca una letra minúscula seguida de una letra mayúscula
+echo preg_match("/[a-z][A-Z]/", $cadena, $matches);
+// Devuelve 1
+
+print_r($matches);
+// Devuelve aE
+```
+
+### preg_match_all
+
+```
+int preg_match_all ($patron, $cadena, [$matches])
+```
+La función preg_match_all() devuelve el número de ocurrencias. El parámetro
+$matches devuelve un array con todas las cadenas que concuerdan con el patrón.
+
+### preg_replace
+
+```
+mixed preg_replace ($patrón, $reemplazo, $cadena)
+```
+Realiza una búsqueda y sustitución de todas las ocurrencias con el patrón.
+
+### preg_grep
+
+```
+array preg_grep ($patron, $input)
+```
+Dado de un array, busca los elementos que coinciden con el patrón y devuelve un
+nuevo array únicamente con esos elementos.
