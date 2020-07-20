@@ -152,3 +152,88 @@ bool copy ($source_path, $dest_path)
 bool unlink ($filename)
 fwrite() escribe en el fichero. 
 ```
+
+# Regex
+
+```
+$cadena = "abcdefghijklmnñopqrstuvwz";
+//buscamos 'abc'
+echo preg_match("/abc/", $cadena);
+// Devuelve 1
+```
+
+Nunca usaremos expresiones regulares para hacer búsquedas simples como estas.
+Para ello disponemos de las funciones strstr() o strpos().
+
+## Metachars
+```
+\ carácter de escape
+^ inicio de cadena
+$ final de cadena
+. cualquier carácter
+* cero o mas
++ uno o mas
+? cero o una
+|  alternar
+() agrupar
+[] clase de carácter
+{} número de veces
+```
+
+
+
+Example \
+
+```
+$cadena = "https://www.example.com";
+//buscamos 'https://'
+echo preg_match("/https:\/\//", $cadena);
+// Devuelve 1
+```
+
+Example ^ 
+
+```
+$cadena2 = "Consulta esta URL http://www.example.com";
+echo preg_match("/^http/", $cadena2);
+// Devuelve 0
+```
+
+Example $
+
+```
+$cadena = "abcdefghijklmnñopqrstuvwz";
+//buscamos z al final de la cadena
+echo preg_match("/z$/", $cadena);
+// Devuelve 1
+```
+Example .
+
+```
+$cadena = "abc";
+echo preg_match_all("/./", $cadena);
+// Devuelve 3
+```
+
+Example *
+
+```
+$string1 = "Drupal 8";
+echo preg_match("/Drupal *8/", $string1); // Devuelve 1
+
+$string4 = "Drupal .8";
+echo preg_match("/Drupal *8/", $string4); // Devuelve 0
+```
+
+Example +
+
+```
+$string2 = "Drupal8";
+echo preg_match("/Drupal +8/", $string2); // Devuelve 0
+$string3 = "Drupal
+8";
+echo preg_match("/Drupal +8/", $string3); // Devuelve 1
+```
+
+
+
