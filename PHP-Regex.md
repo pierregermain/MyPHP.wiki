@@ -156,25 +156,14 @@ echo preg_match("/drupal/i", $string2); // Devuelve 1
 
 ## Secuencias especiales
 
-```
- = [0-9]  
-\D = [^0-9] 
-\n C
-\r 
-\t
-\s = 
-\S = 
-\w = 
-\W = 
-```
 | Secuencia  |  Equivalencia | Descripción  |
 |---|---|---|
-| \d  |   | Cualquier carácter numérico  |
-| \D  |   | Cualquier carácter no numérico  |
+| \d  | [0-9]  | Cualquier carácter numérico  |
+| \D  |  [^0-9]  | Cualquier carácter no numérico  |
 | \n  |   | Carácter de nueva línea (o salto de línea).  |
 | \r  |   | Retorno de carro.  |
 | \t  |   |   Tabulador. |
-| \s  | [ \t\n\r\f\v]   |   |
-| \S  | [^ \t\n\r\f\v]  |   |
-| \w | [a-zA-Z0-9_] | |
-| \W| [^a-zA-Z0-9_] | |
+| \s  | [ \t\n\r\f\v]   |  Cualquier carácter de espacio en blanco |
+| \S  | [^ \t\n\r\f\v]  | Cualquier carácter que no es un espacio en blanco  |
+| \w | [a-zA-Z0-9_] | Cualquier carácter alfanumérico (+ guión bajo) |
+| \W| [^a-zA-Z0-9_] | Cualquier carácter no alfanumérico |
