@@ -104,7 +104,7 @@ $string1 = "Drupal 8";
 echo preg_match("/Drupal (7|8)/", $string1); // Devuelve 1
 ```
 
-## []
+### []
 
 ```
 [a-z]. Cualquier carácter entre la a y la z minúsculas.
@@ -127,7 +127,7 @@ $string2 = "Drupal es un CMS";
 echo preg_match("/Drupal [0-9]+/", $string2); // Devuelve 0
 ```
 
-## {}
+### {}
 ```
 {3}. Se debe repetir 3 veces.
 {2,5}. Se debe repetir de 2 a 5 veces.
@@ -140,3 +140,41 @@ $string1 = "Aab12345";
 echo preg_match("/^[A-Z][a-z]{2}[0-9]{3,}/", $string1);
 // Devuelve 1
 ```  
+
+## Modificadores
+
+```
+i: caseinsensitive
+m: multiple lines
+```
+
+Example:
+```
+$string2 = "DRUPAL 8";
+echo preg_match("/drupal/i", $string2); // Devuelve 1
+```
+
+## Secuencias especiales
+
+```
+ = [0-9]  
+\D = [^0-9] 
+\n C
+\r 
+\t
+\s = 
+\S = 
+\w = 
+\W = 
+```
+| Secuencia  |  Equivalencia | Descripción  |
+|---|---|---|
+| \d  |   | Cualquier carácter numérico  |
+| \D  |   | Cualquier carácter no numérico  |
+| \n  |   | Carácter de nueva línea (o salto de línea).  |
+| \r  |   | Retorno de carro.  |
+| \t  |   |   Tabulador. |
+| \s  | [ \t\n\r\f\v]   |   |
+| \S  | [^ \t\n\r\f\v]  |   |
+| \w | [a-zA-Z0-9_] | |
+| \W| [^a-zA-Z0-9_] | |
