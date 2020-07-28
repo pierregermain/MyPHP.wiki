@@ -213,9 +213,8 @@ array preg_grep ($patron, $input)
 Dado de un array, busca los elementos que coinciden con el patrón y devuelve un
 nuevo array únicamente con esos elementos.
 
-## And Operator
+## Aserciones
 
-```
-(?=r1)(?=r2)
-where r1 and r2 are your regex
-```
+https://desarrollowp.com/blog/tutoriales/buscando-patron-con-expresiones-regulares/
+
+(...)
