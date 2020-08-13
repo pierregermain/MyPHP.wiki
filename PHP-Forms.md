@@ -1,4 +1,4 @@
-# métodos para enviar y obtener información
+# Métodos para enviar y obtener información
 
 - a través de la URL, en forma de parámetros (método get).
 - enviar la información introducida al servidor (métodos get/post).
