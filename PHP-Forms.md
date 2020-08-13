@@ -20,17 +20,17 @@ Ejemplo:
 Fichero formulario.php
 
 <html>
-<head>
-<title>Formulario POST</title>
+ <head>
+ <title>Formulario POST</title>
 </head>
 <body>
-<form name="formulario1" method="post" action="procesar.php">
-<select name="year">
-<option value="1978">1978</option>
-<option value="2000">2000</option>
-</select>
-<input type="submit" name="enviar">
-</form>
+  <form name="formulario1" method="post" action="procesar.php">
+    <select name="year">
+      <option value="1978">1978</option>
+      <option value="2000">2000</option>
+    </select>
+    <input type="submit" name="enviar">
+  </form>
 </body>
 
 Fichero procesar.php
