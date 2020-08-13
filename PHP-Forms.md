@@ -36,7 +36,7 @@ Fichero formulario.php
 Fichero procesar.php
 
 <?php
-if isset($_POST["year"]){
+if (isset($_POST["year"])){
   $year = $_POST["year"];
   echo "La fecha es $year";
 }
