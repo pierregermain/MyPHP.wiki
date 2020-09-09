@@ -10,7 +10,7 @@ Ejemplo:
      - Car
      - Motorbike
 
-``` (php)
+```(php)
 class Vehicle {
 
   public $brand;
