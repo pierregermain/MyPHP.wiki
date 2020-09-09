@@ -43,3 +43,5 @@ class Motorbike extends Vehicle {
 
 $car = Vehicle::create('car','Ford');
 
+# El patrón Singleton
+
