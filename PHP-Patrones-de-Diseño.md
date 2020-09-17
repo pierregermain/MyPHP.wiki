@@ -45,3 +45,27 @@ $car = Vehicle::create('car','Ford');
 
 # El patrón Singleton
 
+El patrón Singleton fuerza a que una clase solo pueda ser instanciada una vez. Por
+tanto, solo habrá un objeto de esa clase.
+
+```
+class User {
+  private static $instance;
+  public static function getInstance() {
+    if (!isset(self::$instance)) {
+      // Instanciación de la clase, llama a __construct()
+      self::$instance = new self();
+    }
+    return self::$instance;
+  }
+  private function __construct() {
+    // Hacer cosas con la clase
+  }
+  private function __clone() {
+  }
+}
+$user1 = User::getInstance();
+$user2 = User::getInstance();
+if ($user1 === $user2) print "Se trata del mismo objeto";
+// Devuelve: Se trata del mismo objeto
+```
