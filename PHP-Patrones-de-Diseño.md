@@ -69,3 +69,31 @@ $user2 = User::getInstance();
 if ($user1 === $user2) print "Se trata del mismo objeto";
 // Devuelve: Se trata del mismo objeto
 ```
+
+```
+class User {
+  private static $instance;
+  private $name;
+  public static function getInstance($name) {
+    if (!isset(self::$instance)) {
+      // Instanciación de la clase, llama a __construct()
+      self::$instance = new self($name);
+    }
+    else{
+      print 'Has already been instantiated';
+    }
+    return self::$instance;
+  }
+  private function __construct($name) {
+    $this->name = $name;
+  }
+  private function __clone() {
+  }
+  public function getName() {
+    return $this->name;
+  }
+}
+$user1 = User::getInstance('Fran');
+$user2 = User::getInstance('Pierre');
+print $user2->getName(); // Imprime Fran
+```
