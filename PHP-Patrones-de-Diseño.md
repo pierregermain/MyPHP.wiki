@@ -69,3 +69,5 @@ $user2 = User::getInstance();
 if ($user1 === $user2) print "Se trata del mismo objeto";
 // Devuelve: Se trata del mismo objeto
 ```
+
+# El patrón Adapter
