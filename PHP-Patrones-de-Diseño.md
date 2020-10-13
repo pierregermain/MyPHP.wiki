@@ -96,7 +96,8 @@ class MotorDiesel extends Motor {
     print "Enciende el motor<br>";
   }
 }
-// nos llega un nuevo MotorElectrico con un funcionamiento algo diferente a lo esperado por nuestro sistema:
+
+// MotorElectrico (clase "externa")
 class MotorElectrico {
   private $conectado;
   public function __construct() {
@@ -108,7 +109,8 @@ class MotorElectrico {
     $this->conectado = TRUE;
   }
 }
-//Sin modificar esta clase, crearemos una nueva clase MotorElectricoAdapter que sirva como adaptador y enlace con la clase "externa".
+
+// Crearemos una nueva clase adaptador que enlace con la clase "externa".
 class MotorElectricoAdapter extends Motor{
   private $motorElectrico;
   public function __construct(){
@@ -117,9 +119,11 @@ class MotorElectricoAdapter extends Motor{
   }
   public function encender() {
     $this->motorElectrico->conectar();
-    $this->motorElectrico->activar();
   }
 }
+
+// En nuestro sistema no instanciaremos directamente la clase externa
+// (MotorElectrico), sino que usaremos la clase adaptadora como intermediaria:
 $motorDiesel = new MotorDiesel();
 $motorDiesel->encender();
 $motorElectrico = new MotorElectricoAdapter();
