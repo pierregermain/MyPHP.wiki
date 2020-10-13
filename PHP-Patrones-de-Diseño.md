@@ -78,5 +78,50 @@ if ($user1 === $user2) print "Se trata del mismo objeto";
 
 ## Ejemplo
 
- - Clase *abstracta* llamada `Motor`, desde la que heredan subclases `MotorDiesel` y `MotorGasolina`. 
- - La clase abstracta obliga a que las clases hijas implementen los métodos `encender()`, `acelerar()` y `apagar()`.
+ - Clase *abstracta* llamada `Motor`, desde la que hereda subclase `MotorDiesel`. 
+ - La clase abstracta obliga a que las clases hijas implementen el método `encender()`.
+
+```
+<?php
+
+abstract class Motor {
+  abstract public function encender();
+}
+
+class MotorDiesel extends Motor {
+  public function __construct() {
+    print "Nuevo motor Diesel<br>";
+  }
+  public function encender() {
+    print "Enciende el motor<br>";
+  }
+}
+// nos llega un nuevo MotorElectrico con un funcionamiento algo diferente a lo esperado por nuestro sistema:
+class MotorElectrico {
+  private $conectado;
+  public function __construct() {
+    print "Nuevo motor electrico<br>";
+    $this->conectado = FALSE;
+  }
+  public function conectar() {
+    print "Conecta motor electrico<br>";
+    $this->conectado = TRUE;
+  }
+}
+//Sin modificar esta clase, crearemos una nueva clase MotorElectricoAdapter que sirva como adaptador y enlace con la clase "externa".
+class MotorElectricoAdapter extends Motor{
+  private $motorElectrico;
+  public function __construct(){
+    $this->motorElectrico = new MotorElectrico();
+    print "Creando adaptador para motor Electrico<br>";
+  }
+  public function encender() {
+    $this->motorElectrico->conectar();
+    $this->motorElectrico->activar();
+  }
+}
+$motorDiesel = new MotorDiesel();
+$motorDiesel->encender();
+$motorElectrico = new MotorElectricoAdapter();
+$motorElectrico->encender();
+```
