@@ -2,7 +2,7 @@
 
 Añade un método a una clase que según sus parámetros permite instanciar a subclases.
 
-Ejemplo:
+## Ejemplo
 
  - Vehicle
    - $brand
