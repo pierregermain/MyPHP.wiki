@@ -78,5 +78,5 @@ if ($user1 === $user2) print "Se trata del mismo objeto";
 
 ## Ejemplo
 
-Definimos una clase *abstracta* llamada `Motor`, desde la que heredan subclases `MotorDiesel` y `MotorGasolina`. La clase abstracta obliga a
-que las clases hijas implementen los métodos `encender()`, `acelerar()` y `apagar()`.
+ - Clase *abstracta* llamada `Motor`, desde la que heredan subclases `MotorDiesel` y `MotorGasolina`. 
+ - La clase abstracta obliga a que las clases hijas implementen los métodos `encender()`, `acelerar()` y `apagar()`.
