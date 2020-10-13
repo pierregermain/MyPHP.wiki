@@ -71,3 +71,12 @@ if ($user1 === $user2) print "Se trata del mismo objeto";
 ```
 
 # El patrón Adapter
+
+ - Sirve para reutilizar varias clases dentro de una clase contenedor.
+ - Dentro de la clase contenedor usamos esas clases mediante métodos y propiedades.
+ - Sirve para poder usar liberías externas que no se deben modificar
+
+## Ejemplo
+
+Definimos una clase *abstracta* llamada `Motor`, desde la que heredan subclases `MotorDiesel` y `MotorGasolina`. La clase abstracta obliga a
+que las clases hijas implementen los métodos `encender()`, `acelerar()` y `apagar()`.
