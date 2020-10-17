@@ -134,6 +134,9 @@ $motorElectrico->encender();
 
 Sirve para añadir funcionalidad a otra clase instanciada (sin modificarla)
 
+## Ejemplo:
+BookDecorator es Decorator de Book: Añade un método que te devuelve formateado el autor y título del libro
+
 ```
 <?php
 class Book {
