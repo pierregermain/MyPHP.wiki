@@ -129,3 +129,38 @@ $motorDiesel->encender();
 $motorElectrico = new MotorElectricoAdapter();
 $motorElectrico->encender();
 ```
+
+# Patrón Decorador
+
+Sirve para añadir funcionalidad a otra clase instanciada (sin modificarla)
+
+```
+<?php
+class Book {
+  private $title;
+  private $author;
+  public function __construct($title, $author) {
+    $this->title = $title;
+    $this->author = $author;
+  }
+  public function getTitle() {
+    return $this->title;
+  }
+  public function getAuthor() {
+    return $this->author;
+  }
+}
+class BookDecorator {
+  protected $book;
+  public function __construct(Book $original_book) {
+    $this->book = $original_book;
+  }
+  function getTitleAndAuthor() {
+    return "<strong>" . $this->book->getTitle() .
+      "</strong> by " . $this->book->getAuthor();
+  }
+}
+$book = new Book("The Girl on the Train", "Paula Hawkins");
+$bookFormatter = new BookDecorator($book);
+print $bookFormatter->getTitleAndAuthor();
+```
