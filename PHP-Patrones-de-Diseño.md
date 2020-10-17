@@ -225,6 +225,49 @@ print $book->getTitleAndAuthorFormatted() . "<br>";
 - El observador implementa update()
 - En Php tenemos las clases SplSubject, SplObserver, SplObjectStorage para implementar este patrón.
 
-# Patrón DI
+# Patrón Dependency Injection (DI)
 
+- Se suministran objetos a una clase en lugar de crearlos desde la propia clase.
 
+## Ejemplo
+
+ - Tenemos la interfaz EventLogInterface que obliga a implementar log()
+ - Creamos dos clases EventLogFile y EventeLogDatabase que implementan log: Uno para escribir a fichero y otro a db
+ - La DI es cuando creamos nuestra clase User podemos injectarle EventLogInterface para decirle si usar la clase EventLogFile o EventLogDatabase.
+
+```
+<?php
+interface EventLogInterface {
+  public function log($message);
+}
+class EventLogFile implements EventLogInterface {
+  public function log($message) {
+    //guarda el log en un archivo de log
+  }
+}
+class EventLogDatabase implements EventLogInterface {
+  public function log($message) {
+    //guarda el log en la base de datos
+  }
+}
+class User {
+  protected $logDestination;
+  protected $username;
+  public function __construct($username, EventLogInterface $logDestination) {
+    $this->username = $username;
+    $this->logDestination = $logDestination;
+  }
+  public function login() {
+    $this->logDestination->log("El usuario " . $this->username . " se
+ha logueado correctamente.");
+  }
+  public function setLogDestination(EventLogInterface $logDestination) {
+    $this->logDestination = $logDestination;
+  }
+}
+// DI en el constructor
+$user1 = new User("Fran", new EventLogFile());
+$user1->login();
+// Di usando método
+$user1->setLogDestination(new EventLogDatabase());
+```
