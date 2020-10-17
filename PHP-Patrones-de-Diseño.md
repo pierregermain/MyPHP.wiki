@@ -167,3 +167,54 @@ $book = new Book("The Girl on the Train", "Paula Hawkins");
 $bookFormatter = new BookDecorator($book);
 print $bookFormatter->getTitleAndAuthor();
 ```
+
+# Patrón Strategy
+- Es un patrón de comportamiento
+- Sirve para en tiempo de ejecución decidir que camino seguir
+
+## Ejemplo
+
+```
+// Obligamos con esta interfaz a que se tenga que implementar el showTitleAndAuthor.
+interface StrategyInterface {
+  public function showTitleAndAuthor($book);
+}
+
+class Book {
+  private $title;
+  private $author;
+
+  private $formatter;
+
+  public function __construct($title, $author) {
+    $this->title = $title;
+    $this->author = $author;
+  }
+  public function getTitle() {
+    return $this->title;
+  }
+  public function getAuthor() {
+    return $this->author;
+  }
+  public function getTitleAndAuthor() {
+    return $this->getTitle() . ' by ' . $this->getAuthor();
+  }
+  public function setFormatter(StrategyInterface $formatterType) {
+    $this->formatter = $formatterType;
+  }
+  public function getTitleAndAuthorFormatted() {
+    return $this->formatter->showTitleAndAuthor($this);
+  }
+}
+
+class StrategyUpper implements StrategyInterface {
+  public function showTitleAndAuthor($book) {
+    return strtoupper($book->getTitleAndAuthor());
+  }
+}
+
+$book = new Book("The Girl on the Train", "Paula Hawkins");
+$book->setFormatter(new StrategyUpper());
+print $book->getTitleAndAuthorFormatted() . "<br>";
+
+```
