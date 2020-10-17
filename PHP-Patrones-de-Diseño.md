@@ -237,6 +237,7 @@ print $book->getTitleAndAuthorFormatted() . "<br>";
 
 ```
 <?php
+
 interface EventLogInterface {
   public function log($message);
 }
@@ -250,6 +251,7 @@ class EventLogDatabase implements EventLogInterface {
     //guarda el log en la base de datos
   }
 }
+
 class User {
   protected $logDestination;
   protected $username;
@@ -265,9 +267,11 @@ ha logueado correctamente.");
     $this->logDestination = $logDestination;
   }
 }
+
 // DI en el constructor
 $user1 = new User("Fran", new EventLogFile());
 $user1->login();
-// Di usando método
+
+// DI usando método para ello
 $user1->setLogDestination(new EventLogDatabase());
 ```
