@@ -218,3 +218,9 @@ $book->setFormatter(new StrategyUpper());
 print $book->getTitleAndAuthorFormatted() . "<br>";
 
 ```
+# Patrón Observer
+- Es un patrón de comportamiento
+- Permite que uno o varios objetos Observadores sean notificados por el objeto observado llamdo Sujeto
+- El sujeto implementa attach(), detach() y notify()
+- El observador implementa update()
+- En Php tenemos las clases SplSubject, SplObserver, SplObjectStorage para implementar este patrón.
