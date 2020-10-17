@@ -224,3 +224,7 @@ print $book->getTitleAndAuthorFormatted() . "<br>";
 - El sujeto implementa attach(), detach() y notify()
 - El observador implementa update()
 - En Php tenemos las clases SplSubject, SplObserver, SplObjectStorage para implementar este patrón.
+
+# Patrón DI
+
+
