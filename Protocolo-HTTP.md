@@ -27,3 +27,9 @@ En la response se incluye la siguiente información
 
 Para leer las cabeceras desde PHP podemos usar las variables super globales $_SERVER, $_GET, $_POST o $_REQUEST.
 
+## Symfony
+
+Para interactuar en Symfony con las Requeset y Respuestas tenemos las clases Request y Response del componente HttpFoundation.
+
+
+
