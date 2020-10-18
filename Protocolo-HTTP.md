@@ -13,3 +13,13 @@ URI (Uniform Resource Identifier). Puede ser de dos tipos (o ambos a la vez)
 - Host: Dominio o subdominio
 - Accept: Formato de respuesta aceptado
 - User-Agent
+
+# Response
+En la response se incluye la siguiente información
+- Código estado
+- Content Type
+- Content Language
+- Content Length
+- Date: Fecha en la que se genera la respuesta
+- Las Modified: Fecha en la que por última vez se modificó el recurso
+
