@@ -16,7 +16,7 @@ URI (Uniform Resource Identifier). Puede ser de dos tipos (o ambos a la vez)
 
 # Response
 En la response se incluye la siguiente información
-- Código estado
+- [Código estado](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
 - Content Type
 - Content Language
 - Content Length
