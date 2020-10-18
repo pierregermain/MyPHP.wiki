@@ -6,10 +6,10 @@ URI (Uniform Resource Identifier). Puede ser de dos tipos (o ambos a la vez)
    - URL: Para localizar recurso
    - URN: Para darle nombre al recurso
 - Métodos mas usados
- - GET: Solicitud visible
- - POST: Para update
- - PUT: Para upload
- - DELETE
+  - GET: Solicitud visible
+  - POST: Para update
+  - PUT: Para upload
+  - DELETE
 - Host: Dominio o subdominio
 - Accept: Formato de respuesta aceptado
 - User-Agent
