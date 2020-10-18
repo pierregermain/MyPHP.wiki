@@ -23,3 +23,7 @@ En la response se incluye la siguiente información
 - Date: Fecha en la que se genera la respuesta
 - Las Modified: Fecha en la que por última vez se modificó el recurso
 
+# PHP
+
+Para leer las cabeceras desde PHP podemos usar las variables super globales $_SERVER, $_GET, $_POST o $_REQUEST.
+
