@@ -218,3 +218,21 @@ nuevo array únicamente con esos elementos.
 https://desarrollowp.com/blog/tutoriales/buscando-patron-con-expresiones-regulares/
 
 (...)
+
+# Functions
+
+```
+/**
+ * Validate string is an ASCII string. (Returns true if valid)
+ *
+ * @param string $formfield
+ *   The validated element.
+ */
+function _validateStringIsAscii($string) {
+  if (preg_match('!^[A-Za-z0-9-_.]+$!', $string)) {
+    return TRUE;
+  }
+  return FALSE;
+}
+
+```
