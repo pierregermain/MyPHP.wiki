@@ -9,13 +9,13 @@ php --ini
 memory_limit = 4096M
 ; Uploads
 ; Note: "post_max_size" should be greater than "upload_max_filesize"
-memory_limit            = 4000M
-post_max_size           = 1024M
-upload_max_filesize     = 900M
+memory_limit            = 512M
+post_max_size           = 384M
+upload_max_filesize     = 256M
 max_file_uploads        = 10
 
-max_execution_time = 600
-max_input_time = 1000
+max_execution_time = 120
+max_input_time = 60
 max_input_vars = 1000
 ```
 
