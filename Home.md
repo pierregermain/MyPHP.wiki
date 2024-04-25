@@ -191,3 +191,10 @@ $key = key($array); // Get the key of the current element of the array
 
 var_dump($key);
 ```
+
+# Poner key como valor en un array
+
+```
+      // Ensure that the same value is duplicated as key and value of the array.
+      $available_countries = array_combine($available_countries, $available_countries);
+```
