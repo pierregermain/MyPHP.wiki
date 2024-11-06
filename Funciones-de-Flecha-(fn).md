@@ -66,7 +66,7 @@ Array
 ```
 
 Código equivalente con funciones anónimas:
-```
+```php
 $numbers = [1, 2, 3, 4, 5];
 $squares = array_map(function($n) {
     return $n ** 2;
