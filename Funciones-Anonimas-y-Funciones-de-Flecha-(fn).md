@@ -48,7 +48,7 @@ Código equivalente:
 <?php
 function square($n)
 {
-  return ($n * 2);
+  return ($n ** 2);
 }
 
 $a = [1, 2, 3, 4, 5];
