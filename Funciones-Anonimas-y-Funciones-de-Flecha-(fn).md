@@ -46,7 +46,7 @@ En este caso, hemos usado array_map para aplicar la función de flecha a cada el
 Código equivalente:
 ```php
 <?php
-function cube($n)
+function square($n)
 {
   return ($n * 2);
 }
