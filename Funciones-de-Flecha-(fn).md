@@ -65,3 +65,12 @@ Array
 )
 ```
 
+Código equivalente con funciones anónimas:
+```
+$numbers = [1, 2, 3, 4, 5];
+$squares = array_map(function($n) {
+    return $n ** 2;
+}, $numbers);
+print_r($squares); // Salida: Array ( [0] => 1 [1] => 4 [2] => 9 [3] => 16 [4] => 25 )
+```
+
