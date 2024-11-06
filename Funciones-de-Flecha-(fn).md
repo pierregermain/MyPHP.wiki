@@ -55,6 +55,8 @@ $a = [1, 2, 3, 4, 5];
 $b = array_map('square', $a);
 print_r($b);
 ?>
+
+// Salida:
 Array
 (
     [0] => 1
